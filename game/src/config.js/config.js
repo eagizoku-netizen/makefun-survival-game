@@ -1,0 +1,19 @@
+// Embervale: Last Hearth — tuning numbers in one place.
+export const VIEW_WIDTH = 1280;
+export const VIEW_HEIGHT = 720;
+export const WORLD_WIDTH = 2400;
+export const WORLD_HEIGHT = 1600;
+export const DAY_LENGTH_SECONDS = 150;
+export const PLAYER_SPEED = 230;
+export const PLAYER_RADIUS = 18;
+export const GATHER_RANGE = 90;
+export const GATHER_SECONDS = 0.7;
+export const WOLF_SPEED = 150;
+export const WOLF_ATTACK_DAMAGE = 9;
+export const CAMPFIRE_LIGHT_RADIUS = 200;
+export const TORCH_LIGHT_RADIUS = 130;
+export const MAX_HEALTH = 100;
+export const MAX_HUNGER = 100;
+export const HUNGER_DRAIN_PER_SECOND = 0.55;
+export const STARVE_DAMAGE_PER_SECOND = 4;
+export const CAMPFIRE_HEAL_PER_SECOND = 1.5;
